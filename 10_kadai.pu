@@ -1,0 +1,12 @@
+@startuml
+left to right direction
+actor "Student" as st
+rectangle "el-Campus" {
+    usecase "小テスト" as UC1
+    usecase "お知らせ閲覧" as UC2
+    usecase "課題提出" as UC3
+}
+st --> UC1
+st --> UC2
+st --> UC3
+@enduml
