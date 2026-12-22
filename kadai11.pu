@@ -1,0 +1,29 @@
+@startuml
+left to right direction
+
+package "el-Campus" {
+    usecase "課題提出" as f1
+    usecase "教材をダウンロードする" as f2
+    usecase "お知らせを確認する" as f3
+    usecase "過去の提出課題を確認する" as f4
+}
+
+package "UNIVERSAL PASSPORT" {
+    usecase "履修登録をする" as f5
+    usecase "成績を確認する" as f6
+    usecase "時間割を確認する" as f7
+    usecase "シラバスを閲覧する" as f8
+    usecase "履修登録内容を確認する" as f9
+}
+
+:学生: --> f1
+:学生: --> f2
+:学生: --> f3
+:学生: --> f4
+:学生: --> f5
+:学生: --> f6
+:学生: --> f7
+:学生: --> f8
+:学生: --> f9
+
+@enduml
