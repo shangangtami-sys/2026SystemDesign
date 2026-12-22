@@ -1,0 +1,11 @@
+@startuml
+participant Main as "メイン関数"
+participant Calculate as "calculate()"
+participant GetInput as "getInput()"
+
+Main -> Calculate: calculate()を呼び出す
+Calculate -> GetInput: getInput()を呼び出す
+GetInput --> Calculate: 入力データを返す
+Calculate --> Main: 計算結果を返す
+Main -> Main: 結果を出力する
+@enduml
